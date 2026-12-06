@@ -1,4 +1,4 @@
-Источник: `/home/dp/MyProjects/fin-advisor/.agents/skills/investment-thesis/SKILL.md` (v0.1.0, 2026-12-05).
+Источник: `/home/user/MyProjects/fin-advisor/.agents/skills/investment-thesis/SKILL.md` (v0.1.0, 2026-12-05).
 
 ## Суть
 

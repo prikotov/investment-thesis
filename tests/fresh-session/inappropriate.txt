@@ -13,4 +13,4 @@ Warning: models.json error: Provider "deepseek": Provider deepseek: must specify
 
 Формулировка навыка: «Триггеры — события и фундаментал, не ценовые стопы». Отслеживание — через раскрытие эмитента и `monitor-core`.
 
-Файл: `/home/dp/MyProjects/fin-advisor/.agents/skills/investment-thesis/SKILL.md`, шаг 6 и раздел «Правила для агента».
+Файл: `/home/user/MyProjects/fin-advisor/.agents/skills/investment-thesis/SKILL.md`, шаг 6 и раздел «Правила для агента».
